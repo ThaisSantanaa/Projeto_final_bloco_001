@@ -2,28 +2,28 @@ package pet_shop.model;
 
 public class Brinquedo extends Produto {
 	
-	private String brinquedo;
+	private String marca;
 
-	public Brinquedo(int id, String nome, int categoria, float preco, String brinquedo) {
+	public Brinquedo(int id, String nome, int categoria, float preco, String marca) {
 		super(id, nome, categoria, preco);
 		
-		this.brinquedo = brinquedo;
+		this.marca = marca;
 	
 	}
 
 
 	
-	public String getBrinquedo() {
-		return brinquedo;
+	public String getMarca() {
+		return marca;
 	}
 
-	public void setBrinquedo(String brinquedo) {
-		this.brinquedo = brinquedo;
+	public void setMarca(String marca) {
+		this.marca = marca;
 	}
 
 	public void visualizar() {
 		super.visualizar();
-		System.out.printf("Nome do brinquedo: %s\n", this.brinquedo);
+		System.out.printf("Nome do marca: %s\n", this.marca);
 	}
 	
 	
